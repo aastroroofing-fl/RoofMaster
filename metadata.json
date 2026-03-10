@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Touchup: 4.3",
+  "description": "A professional roofing measurement and reporting tool. Upload aerial imagery, measure roof facets using polygon tools, and generate comprehensive reports with AI-powered material analysis.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
